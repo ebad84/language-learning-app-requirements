@@ -20,18 +20,18 @@ const GITHUB_PDF_RAW_URL = `${GITHUB_REPO_URL}/raw/main/docs/${PDF_FILENAME}`;
 const GITHUB_PDF_VIEW_URL = `${GITHUB_REPO_URL}/blob/main/docs/${PDF_FILENAME}`;
 
 const PDF_CHAPTERS = [
-  'صفحه جلد، فهرست مطالب و شناسنامه داده‌های ۱۸۰۰ پست r/duolingo',
-  'فصل ۱ و ۲: معرفی سیستم «زبان‌یار»، ذینفعان و تحلیل علل موفقیت و شکست دولینگو',
-  'فصل ۳: نمودار درختی دسته‌بندی ریکوایرمنت‌ها و گراف ردیابی اهداف ← نیازمندی‌ها',
-  'فصل ۴: جداول کامل FR-01..25، TC-01..10، QS-01..10، PR، SR، DR و جدول امتیازدهی',
-  'فصل ۵: ۵ وایرفریم اپلیکیشن موبایل زبان‌آموز و پنل وب مدرس/مدیر',
-  'فصل ۶: توجیه انتخاب ریکوایرمنت‌ها، جدول ردیابی نیاز ذینفعان و جمع‌بندی',
+  'صفحه جلد رسمی (محمدرضا عباداله عموقین — ۴۰۳۲۳۱۱۵۱۳۲ | استاد: دکتر علی طائی‌زاده | تحلیل و طراحی نرم‌افزار ۱۴۰۵)',
+  'فصل ۱ تا ۳: مقدمه و خط لوله ۱۸۰۰ پست r/duolingo، تحلیل موفقیت و نقاط ضعف دولینگو، ذینفعان، RACI و پرسوناها',
+  'فصل ۴ و ۵: اهداف S.M.A.R.T.، گراف سه‌سطحی اهداف ← نیازمندی‌ها، دسته‌بندی QFD و نیازمندی‌های دامنه (DR/PR)',
+  'فصل ۶ و ۷: کاتالوگ کامل ۳۳ نیازمندی عملکردی (FR-01..33 در ۱۱ ماژول)، ۹ محدودیت فنی (TC) و ۱۳ نیازمندی غیرعملکردی (NFR)',
+  'فصل ۸: جدول امتیازدهی وزن‌دار ۱۴ ریکوایرمنت، تحلیل حساسیت ۵ سناریو و نقشه راه ۱۶ هفته‌ای (اسپرینت‌ها)',
+  'فصل ۹ تا ۱۲: ۹ وایرفریم (۸ صفحه موبایل W-01..08 + پنل وب W-09)، ماتریس ردیابی، مدیریت ریسک و پیوست سازگاری داده‌ها',
 ];
 
 export default function PdfExportModal({ open, onClose }: PdfExportModalProps) {
   const [status, setStatus] = useState<'idle' | 'loading' | 'ready' | 'error'>('idle');
   const [blobUrl, setBlobUrl] = useState<string | null>(null);
-  const [fileSizeMb, setFileSizeMb] = useState<string>('1.28');
+  const [fileSizeMb, setFileSizeMb] = useState<string>('1.64');
   const [downloadedOnce, setDownloadedOnce] = useState(false);
   const [copiedUrl, setCopiedUrl] = useState(false);
   const blobUrlRef = useRef<string | null>(null);
