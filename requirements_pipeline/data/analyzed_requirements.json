@@ -1,0 +1,1285 @@
+{
+  "metadata": {
+    "subreddit": "duolingo",
+    "source": "arctic_shift_reddit_archive",
+    "lookback_days": 120,
+    "window_start_utc": "2026-08-08T05:42:58Z",
+    "window_end_utc": "2026-12-06T05:42:58Z",
+    "extracted_at_utc": "2026-12-06T05:42:58Z",
+    "total_posts": 1800,
+    "monthly_post_counts": {
+      "2026-08": 300,
+      "2026-09": 450,
+      "2026-10": 450,
+      "2026-11": 450,
+      "2026-12": 150
+    }
+  },
+  "summary": {
+    "total_posts_analyzed": 1800,
+    "posts_matched_to_requirements": 1236,
+    "match_coverage_pct": 68.7,
+    "total_pain_posts": 719,
+    "total_request_posts": 114,
+    "total_requirements": 14,
+    "mandatory_count": 4,
+    "desirable_count": 4,
+    "optional_count": 5,
+    "future_count": 1,
+    "avg_weighted_score": 66.0,
+    "weights": {
+      "reddit_demand": 0.35,
+      "pain_severity": 0.25,
+      "educational_value": 0.25,
+      "feasibility": 0.15
+    }
+  },
+  "requirements": [
+    {
+      "req_id": "REQ-04",
+      "title_fa": "پایداری نرم‌افزار، رفع باگ‌های رابط کاربری و همگام‌سازی مطمئن",
+      "title_en": "Application Stability, UI Layout Integrity & Reliable Sync",
+      "category": "Non-Functional",
+      "category_fa": "غیرعملکردی",
+      "qfd_type": "Expected",
+      "qfd_type_fa": "مورد انتظار",
+      "epic_fa": "کیفیت فنی، کارایی و قابلیت اطمینان",
+      "description_fa": "اپلیکیشن باید بدون کرش، فریز شدن صفحه، به‌هم‌ریختگی ابعاد در دستگاه‌های مختلف و خطای همگام‌سازی پیشرفت بین وب و موبایل عمل کند.",
+      "user_story_fa": "به‌عنوان یک کاربر موبایل و وب، می‌خواهم درس‌ها بدون خطای بارگذاری، پرش صفحه یا از بین رفتن امتیاز پایان درس اجرا و همگام‌سازی شوند.",
+      "story_points": 8,
+      "estimated_hours": 44,
+      "sla_metric_fa": "دسترس‌پذیری >= 99.5%، نرخ کرش < 0.2% و زمان پاسخ‌دهی <= 2 ثانیه",
+      "mentions": 436,
+      "mention_share_pct": 18.4,
+      "pain_mentions": 422,
+      "pain_ratio_pct": 96.8,
+      "request_mentions": 26,
+      "total_upvotes": 5983,
+      "total_comments": 3516,
+      "monthly_counts": {
+        "2026-08": 57,
+        "2026-09": 123,
+        "2026-10": 96,
+        "2026-11": 104,
+        "2026-12": 56
+      },
+      "scores": {
+        "reddit_demand": 100.0,
+        "pain_severity": 88.6,
+        "educational_value": 88,
+        "feasibility": 74,
+        "weighted_score": 90.25
+      },
+      "urd_priority": {
+        "tier_en": "Mandatory",
+        "tier_fa": "نیاز اجباری",
+        "moscow": "Must-have",
+        "definition_fa": "این امکان باید در سیستم نهایی وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1y4qf2t",
+          "title": "NINE HUNDRED GEMS FOR A STREAK FREEZE?? SINCE WHEN?!",
+          "snippet": "Seriously thinking of walking away from Duolingo because streak freezes going from 200 to 900 in only a few months is ridiculous",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 1117,
+          "num_comments": 163,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4qf2t/nine_hundred_gems_for_a_streak_freeze_since_when/"
+        },
+        {
+          "id": "1wgzv2m",
+          "title": "All 39 of these at the same time, every day, for 2+ years. Ranked by how much I actually learned.",
+          "snippet": "Duolingo put out a blog post a while back about which language is easiest to learn and never actually committed to an answer. It's Esperanto.  Quick note on what I'm ranking here: this is course quality, not language dif",
+          "date": "2026-09-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 438,
+          "num_comments": 150,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wgzv2m/all_39_of_these_at_the_same_time_every_day_for_2/"
+        },
+        {
+          "id": "1xogmk3",
+          "title": "it's 1200 for one streak freeze?",
+          "snippet": "It went from 200 to 425 per and now its 1200 for the second freeze?? Thats nearly $4 by itself. Whats going on with this strange freeze inflation?",
+          "date": "2026-11-05",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 315,
+          "num_comments": 91,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xogmk3/its_1200_for_one_streak_freeze/"
+        },
+        {
+          "id": "1x6mgx6",
+          "title": "I did it, but I feel cheated.",
+          "snippet": "In the end, I was left with 2 puzzle pieces and 1 duplicate.  I had around 7000+ gems saved up. So, I know that it would still be a gain for me if I buy 2 sets of the 5-piece puzzle pieces.  But I felt cheated because du",
+          "date": "2026-10-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 241,
+          "num_comments": 72,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1x6mgx6/i_did_it_but_i_feel_cheated/"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "req_id": "REQ-07",
+      "title_fa": "مسیر یادگیری استاندارد CEFR و عمق محتوا برای سطوح پیشرفته",
+      "title_en": "CEFR-Aligned Curriculum Depth & Advanced Language Tracks",
+      "category": "Domain",
+      "category_fa": "دامنه",
+      "qfd_type": "Normal",
+      "qfd_type_fa": "عادی",
+      "epic_fa": "عمق آموزشی و استانداردهای زبانی",
+      "description_fa": "سرفصل‌های آموزشی باید منطبق با استاندارد بین‌المللی CEFR (از A1 تا C1) طراحی شوند، تعیین سطح دقیق در شروع داشته باشند و برای زبان‌های کمتر رایج نیز محتوای عمیق و غیرتکراری فراهم کنند.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز هدفمند، می‌خواهم بدانم دقیقاً در چه سطحی از استاندارد CEFR هستم و درس‌هایم به‌جای تکرار جملات بی‌معنی، مرا به تسلط واقعی نزدیک کنند.",
+      "story_points": 13,
+      "estimated_hours": 80,
+      "sla_metric_fa": "انطباق ۱۰۰٪ سرفصل‌ها با سطوح CEFR و آزمون تعیین سطح با دقت >= 90%",
+      "mentions": 396,
+      "mention_share_pct": 16.7,
+      "pain_mentions": 198,
+      "pain_ratio_pct": 50.0,
+      "request_mentions": 49,
+      "total_upvotes": 9205,
+      "total_comments": 4213,
+      "monthly_counts": {
+        "2026-08": 57,
+        "2026-09": 109,
+        "2026-10": 110,
+        "2026-11": 94,
+        "2026-12": 26
+      },
+      "scores": {
+        "reddit_demand": 93.6,
+        "pain_severity": 52.5,
+        "educational_value": 95,
+        "feasibility": 62,
+        "weighted_score": 78.93
+      },
+      "urd_priority": {
+        "tier_en": "Mandatory",
+        "tier_fa": "نیاز اجباری",
+        "moscow": "Must-have",
+        "definition_fa": "این امکان باید در سیستم نهایی وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1wgzv2m",
+          "title": "All 39 of these at the same time, every day, for 2+ years. Ranked by how much I actually learned.",
+          "snippet": "Duolingo put out a blog post a while back about which language is easiest to learn and never actually committed to an answer. It's Esperanto.  Quick note on what I'm ranking here: this is course quality, not language dif",
+          "date": "2026-09-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 438,
+          "num_comments": 150,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wgzv2m/all_39_of_these_at_the_same_time_every_day_for_2/"
+        },
+        {
+          "id": "1wz3v8o",
+          "title": "People who think Duolingo alone will help them become fluent in a language are fools, and those who don't use Duolingo because they think it won't help them learn a language are even bigger fools.",
+          "snippet": "I can speak 3 languages fluently and now I’m learning German through Duolingo.  After keeping a pretty long streak, I can say one thing for sure I am nowhere close to being fluent in German. But I can understand some Ger",
+          "date": "2026-10-06",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 448,
+          "num_comments": 125,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wz3v8o/people_who_think_duolingo_alone_will_help_them/"
+        },
+        {
+          "id": "1y4f7ty",
+          "title": "One Issue Is Ruining Duolingo for German Learners",
+          "snippet": "I’m using Duolingo less and less because German vocabulary reviews and spaced repetition exercises present nouns without their articles.  Learning German nouns without their grammatical gender isn’t just ineffective - it",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 429,
+          "num_comments": 93,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4f7ty/one_issue_is_ruining_duolingo_for_german_learners/"
+        },
+        {
+          "id": "1vzlcxt",
+          "title": "The Price Is Right, but Duolingo",
+          "snippet": "Context: Bea went into Eddy's house, saw a lot of delivery boxes, and found out Eddy had bought a lot of products online off a live stream. She then opened a box to check out what he bought, which got us here.  Knowledge",
+          "date": "2026-08-27",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 241,
+          "num_comments": 28,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1vzlcxt/the_price_is_right_but_duolingo/"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "req_id": "REQ-03",
+      "title_fa": "مکانیزم منصفانه استریک (Streak) و محافظت در برابر از دست رفتن تصادفی",
+      "title_en": "Fair Streak Mechanics & Anti-Anxiety Progress Protection",
+      "category": "Functional",
+      "category_fa": "عملکردی",
+      "qfd_type": "Normal",
+      "qfd_type_fa": "عادی",
+      "epic_fa": "بازی‌وارسازی سالم و حفظ انگیزه",
+      "description_fa": "ثبت پیشرفت روزانه باید با در نظر گرفتن منطقه زمانی کاربر، امکان استراحت هفتگی برنامه‌ریزی‌شده، و جلوگیری از باگ‌های صفر شدن ناگهانی استریک یا Friend Streak طراحی شود.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز پیوسته، می‌خواهم استریک من با در نظر گرفتن منطقه زمانی واقعی و امکان بازیابی خطای سیستمی ثبت شود تا دچار اضطراب و دلسردی نشوم.",
+      "story_points": 5,
+      "estimated_hours": 20,
+      "sla_metric_fa": "دقت ۹۹.۹٪ همگام‌سازی منطقه زمانی و ثبت روزانه بدون از دست رفتن داده",
+      "mentions": 266,
+      "mention_share_pct": 11.2,
+      "pain_mentions": 156,
+      "pain_ratio_pct": 58.6,
+      "request_mentions": 21,
+      "total_upvotes": 6907,
+      "total_comments": 3408,
+      "monthly_counts": {
+        "2026-08": 39,
+        "2026-09": 60,
+        "2026-10": 69,
+        "2026-11": 75,
+        "2026-12": 23
+      },
+      "scores": {
+        "reddit_demand": 70.9,
+        "pain_severity": 58.5,
+        "educational_value": 76,
+        "feasibility": 90,
+        "weighted_score": 71.94
+      },
+      "urd_priority": {
+        "tier_en": "Mandatory",
+        "tier_fa": "نیاز اجباری",
+        "moscow": "Must-have",
+        "definition_fa": "این امکان باید در سیستم نهایی وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1y4qf2t",
+          "title": "NINE HUNDRED GEMS FOR A STREAK FREEZE?? SINCE WHEN?!",
+          "snippet": "Seriously thinking of walking away from Duolingo because streak freezes going from 200 to 900 in only a few months is ridiculous",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 1117,
+          "num_comments": 163,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4qf2t/nine_hundred_gems_for_a_streak_freeze_since_when/"
+        },
+        {
+          "id": "1wz3v8o",
+          "title": "People who think Duolingo alone will help them become fluent in a language are fools, and those who don't use Duolingo because they think it won't help them learn a language are even bigger fools.",
+          "snippet": "I can speak 3 languages fluently and now I’m learning German through Duolingo.  After keeping a pretty long streak, I can say one thing for sure I am nowhere close to being fluent in German. But I can understand some Ger",
+          "date": "2026-10-06",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 448,
+          "num_comments": 125,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wz3v8o/people_who_think_duolingo_alone_will_help_them/"
+        },
+        {
+          "id": "1y4ip51",
+          "title": "Obligatory “I’ve had enough now” post",
+          "snippet": "That’s enough now, I quit. My family subscription cancelled, 800+ day streak in the bin, I’m fed up of *paying* for enshittification.   What did it? A multitude of reasons:  * Engagement farming through UI tactics (tap 3",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 362,
+          "num_comments": 112,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4ip51/obligatory_ive_had_enough_now_post/"
+        },
+        {
+          "id": "1xogmk3",
+          "title": "it's 1200 for one streak freeze?",
+          "snippet": "It went from 200 to 425 per and now its 1200 for the second freeze?? Thats nearly $4 by itself. Whats going on with this strange freeze inflation?",
+          "date": "2026-11-05",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 315,
+          "num_comments": 91,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xogmk3/its_1200_for_one_streak_freeze/"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "req_id": "REQ-01",
+      "title_fa": "مدل تمرین بدون محدودیت تنبیهی (حذف سیستم انرژی/قلب محدودکننده)",
+      "title_en": "Fair Practice Model Without Punitive Energy/Hearts Lockout",
+      "category": "Functional",
+      "category_fa": "عملکردی",
+      "qfd_type": "Normal",
+      "qfd_type_fa": "عادی",
+      "epic_fa": "مدل دسترسی و یادگیری مستمر",
+      "description_fa": "کاربران نسخه رایگان در حین یادگیری نباید به دلیل خطاهای طبیعی آموزشی از ادامه تمرین محروم شوند؛ سیستم باید تمرین نامحدود با بازخورد اصلاحی ارائه دهد و اشتراک پولی بر ارزش افزوده واقعی (نه تنبیه خطا) متمرکز باشد.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز، می‌خواهم بدون ترس از تمام شدن قلب یا انرژی بتوانم خطا کنم و تمرین‌هایم را ادامه دهم تا انگیزه یادگیری‌ام حفظ شود.",
+      "story_points": 5,
+      "estimated_hours": 24,
+      "sla_metric_fa": "دسترسی ۱۰۰٪ به تمرین پایه روزانه بدون قفل شدن پس از خطا",
+      "mentions": 221,
+      "mention_share_pct": 9.3,
+      "pain_mentions": 88,
+      "pain_ratio_pct": 39.8,
+      "request_mentions": 19,
+      "total_upvotes": 3574,
+      "total_comments": 1880,
+      "monthly_counts": {
+        "2026-08": 41,
+        "2026-09": 56,
+        "2026-10": 61,
+        "2026-11": 48,
+        "2026-12": 15
+      },
+      "scores": {
+        "reddit_demand": 62.1,
+        "pain_severity": 43.6,
+        "educational_value": 95,
+        "feasibility": 92,
+        "weighted_score": 70.19
+      },
+      "urd_priority": {
+        "tier_en": "Mandatory",
+        "tier_fa": "نیاز اجباری",
+        "moscow": "Must-have",
+        "definition_fa": "این امکان باید در سیستم نهایی وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1y4ip51",
+          "title": "Obligatory “I’ve had enough now” post",
+          "snippet": "That’s enough now, I quit. My family subscription cancelled, 800+ day streak in the bin, I’m fed up of *paying* for enshittification.   What did it? A multitude of reasons:  * Engagement farming through UI tactics (tap 3",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 362,
+          "num_comments": 112,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4ip51/obligatory_ive_had_enough_now_post/"
+        },
+        {
+          "id": "1widw6w",
+          "title": "Ready to cancel super family - Junior's Ducking Toy Hunt",
+          "snippet": "Member since 2014 or so, Super for a few to several years now.  - I can't share family progress when opting out of leagues.  - I can't opt out of chests or having to press on the four ducking times after every ducking le",
+          "date": "2026-09-16",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 230,
+          "num_comments": 55,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1widw6w/ready_to_cancel_super_family_juniors_ducking_toy/"
+        },
+        {
+          "id": "1xfdfgw",
+          "title": "Duolingo impersonating users (after uninstalling the app)",
+          "snippet": "I cancelled my subscription and deleted the app about a month ago (see all the threads about Duo's recent enshittification).  Yesterday I was out with a friend and she held up her phone to show me a Duolingo notification",
+          "date": "2026-10-25",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 249,
+          "num_comments": 13,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xfdfgw/duolingo_impersonating_users_after_uninstalling/"
+        },
+        {
+          "id": "1wqhhb7",
+          "title": "Can’t continue without super",
+          "snippet": "I’ve got two “video calls” in a row can can’t continue to without paying for super.",
+          "date": "2026-09-26",
+          "flair": "Bug?    :LucyTranspEmoij:",
+          "score": 143,
+          "num_comments": 33,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wqhhb7/cant_continue_without_super/"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "req_id": "REQ-08",
+      "title_fa": "مرور هوشمند با تکرار فاصله‌دار (SRS) و بانک واژگان شخصی",
+      "title_en": "Spaced Repetition System (SRS), Mistake Review & Personal Vocab Bank",
+      "category": "Functional",
+      "category_fa": "عملکردی",
+      "qfd_type": "Exciting",
+      "qfd_type_fa": "هیجان‌انگیز",
+      "epic_fa": "تثبیت حافظه و یادگیری تطبیقی",
+      "description_fa": "سیستم باید واژگان و اشتباهات هر کاربر را ذخیره کرده و با الگوریتم تکرار فاصله‌دار (Spaced Repetition) در زمان بهینه یادآوری کند و امکان مشاهده فهرست لغات آموخته‌شده و فلش‌کارت اختصاصی را بدهد.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز، می‌خواهم تمام لغات جدید و اشتباهاتم در یک بانک شخصی ذخیره شوند و سیستم بر اساس منحنی فراموشی آن‌ها را برایم مرور کند.",
+      "story_points": 8,
+      "estimated_hours": 42,
+      "sla_metric_fa": "بهبود نرخ یادآوری واژگان پس از ۳۰ روز به >= 80%",
+      "mentions": 136,
+      "mention_share_pct": 5.7,
+      "pain_mentions": 81,
+      "pain_ratio_pct": 59.6,
+      "request_mentions": 25,
+      "total_upvotes": 2715,
+      "total_comments": 1866,
+      "monthly_counts": {
+        "2026-08": 26,
+        "2026-09": 36,
+        "2026-10": 37,
+        "2026-11": 24,
+        "2026-12": 13
+      },
+      "scores": {
+        "reddit_demand": 45.4,
+        "pain_severity": 61.3,
+        "educational_value": 93,
+        "feasibility": 82,
+        "weighted_score": 66.77
+      },
+      "urd_priority": {
+        "tier_en": "Desirable",
+        "tier_fa": "نیاز مطلوب",
+        "moscow": "Should-have",
+        "definition_fa": "این امکان بهتر است در سیستم نهایی وجود داشته باشد مگر آنکه هزینه آن بسیار بالا باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1wgzv2m",
+          "title": "All 39 of these at the same time, every day, for 2+ years. Ranked by how much I actually learned.",
+          "snippet": "Duolingo put out a blog post a while back about which language is easiest to learn and never actually committed to an answer. It's Esperanto.  Quick note on what I'm ranking here: this is course quality, not language dif",
+          "date": "2026-09-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 438,
+          "num_comments": 150,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wgzv2m/all_39_of_these_at_the_same_time_every_day_for_2/"
+        },
+        {
+          "id": "1wz3v8o",
+          "title": "People who think Duolingo alone will help them become fluent in a language are fools, and those who don't use Duolingo because they think it won't help them learn a language are even bigger fools.",
+          "snippet": "I can speak 3 languages fluently and now I’m learning German through Duolingo.  After keeping a pretty long streak, I can say one thing for sure I am nowhere close to being fluent in German. But I can understand some Ger",
+          "date": "2026-10-06",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 448,
+          "num_comments": 125,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wz3v8o/people_who_think_duolingo_alone_will_help_them/"
+        },
+        {
+          "id": "1y4f7ty",
+          "title": "One Issue Is Ruining Duolingo for German Learners",
+          "snippet": "I’m using Duolingo less and less because German vocabulary reviews and spaced repetition exercises present nouns without their articles.  Learning German nouns without their grammatical gender isn’t just ineffective - it",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 429,
+          "num_comments": 93,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4f7ty/one_issue_is_ruining_duolingo_for_german_learners/"
+        },
+        {
+          "id": "1wykrfa",
+          "title": "Duolingo is suddenly too difficult",
+          "snippet": "I’ve been doing Spanish. Over the past two weeks I’ve done about 1-2 lessons per day and each lesson has mostly new words. It’s very irritating as it’s introducing new words but then not letting me practice them. The top",
+          "date": "2026-10-05",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 84,
+          "num_comments": 98,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wykrfa/duolingo_is_suddenly_too_difficult/"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "req_id": "REQ-13",
+      "title_fa": "امنیت حساب کاربری، پشتیبانی پاسخگو و بازیابی اطلاعات",
+      "title_en": "Account Security, Responsive Support & Data Recovery",
+      "category": "Non-Functional",
+      "category_fa": "غیرعملکردی",
+      "qfd_type": "Expected",
+      "qfd_type_fa": "مورد انتظار",
+      "epic_fa": "امنیت، حریم خصوصی و پشتیبانی",
+      "description_fa": "احراز هویت امن (۲ مرحله‌ای)، رمزنگاری داده‌های کاربر، حفاظت در برابر حذف یا سرقت حساب و سیستم تیکتینگ شفاف با زمان پاسخ‌دهی مشخص برای حل مشکلات اشتراک و پیشرفت.",
+      "user_story_fa": "به‌عنوان یک کاربر، می‌خواهم حساب کاربری من امن باشد و در صورت بروز مشکل در پرداخت یا از دست رفتن اطلاعات، پشتیبانی پاسخگو و پیگیری‌شدنی در دسترس باشد.",
+      "story_points": 5,
+      "estimated_hours": 28,
+      "sla_metric_fa": "رمزنگاری TLS 1.3 / AES-256 و زمان پاسخ اولیه تیکت پشتیبانی <= 24 ساعت",
+      "mentions": 112,
+      "mention_share_pct": 4.7,
+      "pain_mentions": 89,
+      "pain_ratio_pct": 79.5,
+      "request_mentions": 13,
+      "total_upvotes": 1227,
+      "total_comments": 894,
+      "monthly_counts": {
+        "2026-08": 21,
+        "2026-09": 24,
+        "2026-10": 26,
+        "2026-11": 32,
+        "2026-12": 9
+      },
+      "scores": {
+        "reddit_demand": 39.7,
+        "pain_severity": 75.9,
+        "educational_value": 82,
+        "feasibility": 84,
+        "weighted_score": 65.97
+      },
+      "urd_priority": {
+        "tier_en": "Desirable",
+        "tier_fa": "نیاز مطلوب",
+        "moscow": "Should-have",
+        "definition_fa": "این امکان بهتر است در سیستم نهایی وجود داشته باشد مگر آنکه هزینه آن بسیار بالا باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1y4ip51",
+          "title": "Obligatory “I’ve had enough now” post",
+          "snippet": "That’s enough now, I quit. My family subscription cancelled, 800+ day streak in the bin, I’m fed up of *paying* for enshittification.   What did it? A multitude of reasons:  * Engagement farming through UI tactics (tap 3",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 362,
+          "num_comments": 112,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4ip51/obligatory_ive_had_enough_now_post/"
+        },
+        {
+          "id": "1xfdfgw",
+          "title": "Duolingo impersonating users (after uninstalling the app)",
+          "snippet": "I cancelled my subscription and deleted the app about a month ago (see all the threads about Duo's recent enshittification).  Yesterday I was out with a friend and she held up her phone to show me a Duolingo notification",
+          "date": "2026-10-25",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 249,
+          "num_comments": 13,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xfdfgw/duolingo_impersonating_users_after_uninstalling/"
+        },
+        {
+          "id": "1xxgdl2",
+          "title": "How can I save my 750+ day Duolingo streak during a 10-day Goenka Vipassana retreat?",
+          "snippet": "Hi everyone!  I'm a Duolingo Max subscriber with a 750+ day streak, and I'll be attending a 10-day Goenka Vipassana meditation retreat from December 2–13, 2026.  For those unfamiliar with the course, it's a silent medita",
+          "date": "2026-11-16",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 31,
+          "num_comments": 50,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xxgdl2/how_can_i_save_my_750_day_duolingo_streak_during/"
+        },
+        {
+          "id": "1y4txeu",
+          "title": "600 day streak lost, im so sad, had a crash on my motorcycle and my phone broke but my streak is lowkey the worst part",
+          "snippet": "first i crash over slippery road, my phone screen doesnt turn on but the worst part is that i could keep hearing the duo notifications in the bus knowing i wasnt gonna be home in time, poor bird.  I came home like 1am  a",
+          "date": "2026-11-25",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 18,
+          "num_comments": 52,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4txeu/600_day_streak_lost_im_so_sad_had_a_crash_on_my/"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "req_id": "REQ-02",
+      "title_fa": "توضیحات شفاف گرامر و یادداشت‌های آموزشی ساختاریافته",
+      "title_en": "Structured Grammar Explanations & Lesson Guidebooks",
+      "category": "Domain",
+      "category_fa": "دامنه",
+      "qfd_type": "Normal",
+      "qfd_type_fa": "عادی",
+      "epic_fa": "عمق آموزشی و استانداردهای زبانی",
+      "description_fa": "پیش از شروع هر درس و هنگام بروز خطا، سیستم باید توضیح دقیق و بومی‌سازی‌شده درباره قواعد دستوری، صرف افعال و تفاوت‌های کاربردی ارائه دهد تا کاربر صرفاً حفظ نکند بلکه ساختار زبان را درک کند.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز، می‌خواهم برای هر درس راهنمای گرامری شفاف و توضیح دلیل غلط بودن پاسخ‌هایم را ببینم تا اشتباهات مشابه را تکرار نکنم.",
+      "story_points": 8,
+      "estimated_hours": 40,
+      "sla_metric_fa": "پوشش ۱۰۰٪ قواعد گرامری برای هر واحد درسی سطح A1 تا B2",
+      "mentions": 88,
+      "mention_share_pct": 3.7,
+      "pain_mentions": 61,
+      "pain_ratio_pct": 69.3,
+      "request_mentions": 14,
+      "total_upvotes": 2766,
+      "total_comments": 1166,
+      "monthly_counts": {
+        "2026-08": 19,
+        "2026-09": 26,
+        "2026-10": 18,
+        "2026-11": 20,
+        "2026-12": 5
+      },
+      "scores": {
+        "reddit_demand": 35.0,
+        "pain_severity": 68.6,
+        "educational_value": 96,
+        "feasibility": 78,
+        "weighted_score": 65.1
+      },
+      "urd_priority": {
+        "tier_en": "Desirable",
+        "tier_fa": "نیاز مطلوب",
+        "moscow": "Should-have",
+        "definition_fa": "این امکان بهتر است در سیستم نهایی وجود داشته باشد مگر آنکه هزینه آن بسیار بالا باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1wgzv2m",
+          "title": "All 39 of these at the same time, every day, for 2+ years. Ranked by how much I actually learned.",
+          "snippet": "Duolingo put out a blog post a while back about which language is easiest to learn and never actually committed to an answer. It's Esperanto.  Quick note on what I'm ranking here: this is course quality, not language dif",
+          "date": "2026-09-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 438,
+          "num_comments": 150,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wgzv2m/all_39_of_these_at_the_same_time_every_day_for_2/"
+        },
+        {
+          "id": "1y4f7ty",
+          "title": "One Issue Is Ruining Duolingo for German Learners",
+          "snippet": "I’m using Duolingo less and less because German vocabulary reviews and spaced repetition exercises present nouns without their articles.  Learning German nouns without their grammatical gender isn’t just ineffective - it",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 429,
+          "num_comments": 93,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4f7ty/one_issue_is_ruining_duolingo_for_german_learners/"
+        },
+        {
+          "id": "1y4ip51",
+          "title": "Obligatory “I’ve had enough now” post",
+          "snippet": "That’s enough now, I quit. My family subscription cancelled, 800+ day streak in the bin, I’m fed up of *paying* for enshittification.   What did it? A multitude of reasons:  * Engagement farming through UI tactics (tap 3",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 362,
+          "num_comments": 112,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4ip51/obligatory_ive_had_enough_now_post/"
+        },
+        {
+          "id": "1xg7bay",
+          "title": "Is it just me, or do most of the characters now have unlikeable or contrived personalities?",
+          "snippet": "I've been using Duolingo since I was like twelve, and stories were always one of my favourite activities on the app. I mainly read them in French, and I've been occasionally reading English stories too out of sheer curio",
+          "date": "2026-10-26",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 164,
+          "num_comments": 50,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xg7bay/is_it_just_me_or_do_most_of_the_characters_now/"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "req_id": "REQ-05",
+      "title_fa": "تشخیص دقیق گفتار (ASR) و کیفیت بالای تلفظ صوتی بومی",
+      "title_en": "Accurate Speech Recognition (ASR) & Natural Native Audio",
+      "category": "Non-Functional",
+      "category_fa": "غیرعملکردی",
+      "qfd_type": "Expected",
+      "qfd_type_fa": "مورد انتظار",
+      "epic_fa": "مهارت‌های شنیداری و گفتاری",
+      "description_fa": "موتور تشخیص گفتار باید لهجه‌های مختلف زبان‌آموزان را به‌درستی تشخیص دهد، بدون خطای کاذب در تلفظ اعداد یا کلمات کوتاه، و فایل‌های صوتی درس‌ها باید با صدای طبیعی و واضح گویندگان بومی یا TTS باکیفیت همراه با حالت آهسته باشد.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز، می‌خواهم تمرین‌های گفتاری صدای مرا دقیق تشخیص دهند و تلفظ کلمات را با صدای طبیعی و قابل تنظیم سرعت بشنوم.",
+      "story_points": 13,
+      "estimated_hours": 64,
+      "sla_metric_fa": "دقت تشخیص گفتار (ASR Accuracy) >= 92% و تاخیر ارزیابی صوت <= 1.5 ثانیه",
+      "mentions": 92,
+      "mention_share_pct": 3.9,
+      "pain_mentions": 60,
+      "pain_ratio_pct": 65.2,
+      "request_mentions": 17,
+      "total_upvotes": 1774,
+      "total_comments": 1020,
+      "monthly_counts": {
+        "2026-08": 21,
+        "2026-09": 14,
+        "2026-10": 27,
+        "2026-11": 24,
+        "2026-12": 6
+      },
+      "scores": {
+        "reddit_demand": 35.6,
+        "pain_severity": 65.9,
+        "educational_value": 94,
+        "feasibility": 58,
+        "weighted_score": 61.14
+      },
+      "urd_priority": {
+        "tier_en": "Desirable",
+        "tier_fa": "نیاز مطلوب",
+        "moscow": "Should-have",
+        "definition_fa": "این امکان بهتر است در سیستم نهایی وجود داشته باشد مگر آنکه هزینه آن بسیار بالا باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1wgzv2m",
+          "title": "All 39 of these at the same time, every day, for 2+ years. Ranked by how much I actually learned.",
+          "snippet": "Duolingo put out a blog post a while back about which language is easiest to learn and never actually committed to an answer. It's Esperanto.  Quick note on what I'm ranking here: this is course quality, not language dif",
+          "date": "2026-09-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 438,
+          "num_comments": 150,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wgzv2m/all_39_of_these_at_the_same_time_every_day_for_2/"
+        },
+        {
+          "id": "1y4ip51",
+          "title": "Obligatory “I’ve had enough now” post",
+          "snippet": "That’s enough now, I quit. My family subscription cancelled, 800+ day streak in the bin, I’m fed up of *paying* for enshittification.   What did it? A multitude of reasons:  * Engagement farming through UI tactics (tap 3",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 362,
+          "num_comments": 112,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4ip51/obligatory_ive_had_enough_now_post/"
+        },
+        {
+          "id": "1vzlcxt",
+          "title": "The Price Is Right, but Duolingo",
+          "snippet": "Context: Bea went into Eddy's house, saw a lot of delivery boxes, and found out Eddy had bought a lot of products online off a live stream. She then opened a box to check out what he bought, which got us here.  Knowledge",
+          "date": "2026-08-27",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 241,
+          "num_comments": 28,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1vzlcxt/the_price_is_right_but_duolingo/"
+        },
+        {
+          "id": "1xg7bay",
+          "title": "Is it just me, or do most of the characters now have unlikeable or contrived personalities?",
+          "snippet": "I've been using Duolingo since I was like twelve, and stories were always one of my favourite activities on the app. I mainly read them in French, and I've been occasionally reading English stories too out of sheer curio",
+          "date": "2026-10-26",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 164,
+          "num_comments": 50,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xg7bay/is_it_just_me_or_do_most_of_the_characters_now/"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "req_id": "REQ-09",
+      "title_fa": "رقابت سالم در لیگ‌ها، مقابله با تقلب (XP Farming) و امکان خصوصی‌سازی",
+      "title_en": "Fair Leagues, Anti-Bot XP Integrity & Opt-Out Privacy Toggle",
+      "category": "Functional",
+      "category_fa": "عملکردی",
+      "qfd_type": "Normal",
+      "qfd_type_fa": "عادی",
+      "epic_fa": "بازی‌وارسازی سالم و حفظ انگیزه",
+      "description_fa": "جدول امتیازات (Leaderboard) باید مکانیزم تشخیص ربات و تقلب XP داشته باشد و کاربر بتواند با یک کلیک بدون از دست دادن ویژگی‌های اجتماعی، رقابت لیگ را غیرفعال کند.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز، می‌خواهم در لیگ‌ها فقط با کاربران واقعی رقابت کنم و هر زمان تمایل داشتم بتوانم حالت رقابتی را خاموش کنم تا تمرکزم روی یادگیری باشد.",
+      "story_points": 5,
+      "estimated_hours": 24,
+      "sla_metric_fa": "تشخیص و فیلتر >= 95% الگوی کسب امتیاز غیرعادی (Bot/Farming)",
+      "mentions": 157,
+      "mention_share_pct": 6.6,
+      "pain_mentions": 79,
+      "pain_ratio_pct": 50.3,
+      "request_mentions": 19,
+      "total_upvotes": 3043,
+      "total_comments": 1515,
+      "monthly_counts": {
+        "2026-08": 33,
+        "2026-09": 38,
+        "2026-10": 40,
+        "2026-11": 38,
+        "2026-12": 8
+      },
+      "scores": {
+        "reddit_demand": 49.6,
+        "pain_severity": 52.7,
+        "educational_value": 70,
+        "feasibility": 86,
+        "weighted_score": 60.93
+      },
+      "urd_priority": {
+        "tier_en": "Optional",
+        "tier_fa": "نیاز اختیاری",
+        "moscow": "Could-have",
+        "definition_fa": "این امکان می‌تواند در سیستم وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1y4ip51",
+          "title": "Obligatory “I’ve had enough now” post",
+          "snippet": "That’s enough now, I quit. My family subscription cancelled, 800+ day streak in the bin, I’m fed up of *paying* for enshittification.   What did it? A multitude of reasons:  * Engagement farming through UI tactics (tap 3",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 362,
+          "num_comments": 112,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4ip51/obligatory_ive_had_enough_now_post/"
+        },
+        {
+          "id": "1x6mgx6",
+          "title": "I did it, but I feel cheated.",
+          "snippet": "In the end, I was left with 2 puzzle pieces and 1 duplicate.  I had around 7000+ gems saved up. So, I know that it would still be a gain for me if I buy 2 sets of the 5-piece puzzle pieces.  But I felt cheated because du",
+          "date": "2026-10-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 241,
+          "num_comments": 72,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1x6mgx6/i_did_it_but_i_feel_cheated/"
+        },
+        {
+          "id": "1yczid9",
+          "title": "I wish duolingo would let us choose when to activate the 3x XP boost",
+          "snippet": "I typically do two sessions a day, one in the morning and one at night to get both the morning and night owl chests. However, because the 3x XP activates automatically without any control over it I have to do a long sess",
+          "date": "2026-12-04",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 289,
+          "num_comments": 28,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1yczid9/i_wish_duolingo_would_let_us_choose_when_to/"
+        },
+        {
+          "id": "1widw6w",
+          "title": "Ready to cancel super family - Junior's Ducking Toy Hunt",
+          "snippet": "Member since 2014 or so, Super for a few to several years now.  - I can't share family progress when opting out of leagues.  - I can't opt out of chests or having to press on the four ducking times after every ducking le",
+          "date": "2026-09-16",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 230,
+          "num_comments": 55,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1widw6w/ready_to_cancel_super_family_juniors_ducking_toy/"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "req_id": "REQ-10",
+      "title_fa": "حالت تایپ آزاد پاسخ، دسترسی‌پذیری و سفارشی‌سازی رابط کاربری",
+      "title_en": "Free-Typing Mode, Accessibility & Customizable UX Controls",
+      "category": "Non-Functional",
+      "category_fa": "غیرعملکردی",
+      "qfd_type": "Normal",
+      "qfd_type_fa": "عادی",
+      "epic_fa": "کاربردپذیری و تجربه کاربری (UX)",
+      "description_fa": "کاربر باید بتواند به‌جای انتخاب اجباری از بانک کلمات (Word Bank)، پاسخ را با صفحه‌کلید تایپ کند، انیمیشن‌های اضافه را غیرفعال کند و حالت تاریک یا اندازه فونت مناسب را انتخاب نماید.",
+      "user_story_fa": "به‌عنوان یک کاربر پیشرفته یا دارای نیازهای دسترس‌پذیری، می‌خواهم پاسخ‌ها را خودم تایپ کنم و اندازه فونت، تم رنگی و انیمیشن‌های صفحه را تنظیم کنم.",
+      "story_points": 5,
+      "estimated_hours": 26,
+      "sla_metric_fa": "انطباق کامل با WCAG 2.1 AA و نرخ تکمیل کار بدون راهنما >= 95%",
+      "mentions": 84,
+      "mention_share_pct": 3.5,
+      "pain_mentions": 49,
+      "pain_ratio_pct": 58.3,
+      "request_mentions": 9,
+      "total_upvotes": 1147,
+      "total_comments": 582,
+      "monthly_counts": {
+        "2026-08": 8,
+        "2026-09": 22,
+        "2026-10": 24,
+        "2026-11": 21,
+        "2026-12": 9
+      },
+      "scores": {
+        "reddit_demand": 33.4,
+        "pain_severity": 58.8,
+        "educational_value": 84,
+        "feasibility": 88,
+        "weighted_score": 60.59
+      },
+      "urd_priority": {
+        "tier_en": "Optional",
+        "tier_fa": "نیاز اختیاری",
+        "moscow": "Could-have",
+        "definition_fa": "این امکان می‌تواند در سیستم وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1y4ip51",
+          "title": "Obligatory “I’ve had enough now” post",
+          "snippet": "That’s enough now, I quit. My family subscription cancelled, 800+ day streak in the bin, I’m fed up of *paying* for enshittification.   What did it? A multitude of reasons:  * Engagement farming through UI tactics (tap 3",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 362,
+          "num_comments": 112,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4ip51/obligatory_ive_had_enough_now_post/"
+        },
+        {
+          "id": "1xfdfgw",
+          "title": "Duolingo impersonating users (after uninstalling the app)",
+          "snippet": "I cancelled my subscription and deleted the app about a month ago (see all the threads about Duo's recent enshittification).  Yesterday I was out with a friend and she held up her phone to show me a Duolingo notification",
+          "date": "2026-10-25",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 249,
+          "num_comments": 13,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xfdfgw/duolingo_impersonating_users_after_uninstalling/"
+        },
+        {
+          "id": "1wr6w2x",
+          "title": "Scheißification and gambling",
+          "snippet": "If I still need 20 **new** pieces, getting all 6 packs every day for the 15 days left, I’ll have 90 pieces.  Should all of them be ones I already have, which is probable since I have the majority of the most common ones,",
+          "date": "2026-09-27",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 97,
+          "num_comments": 24,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wr6w2x/scheißification_and_gambling/"
+        },
+        {
+          "id": "1y4txeu",
+          "title": "600 day streak lost, im so sad, had a crash on my motorcycle and my phone broke but my streak is lowkey the worst part",
+          "snippet": "first i crash over slippery road, my phone screen doesnt turn on but the worst part is that i could keep hearing the duo notifications in the bus knowing i wasnt gonna be home in time, poor bird.  I came home like 1am  a",
+          "date": "2026-11-25",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 18,
+          "num_comments": 52,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4txeu/600_day_streak_lost_im_so_sad_had_a_crash_on_my/"
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "req_id": "REQ-14",
+      "title_fa": "تعامل اجتماعی هدفمند (گروه‌های مطالعه و تمرین با دوستان)",
+      "title_en": "Purposeful Social Learning (Study Groups & Collaborative Quests)",
+      "category": "Functional",
+      "category_fa": "عملکردی",
+      "qfd_type": "Exciting",
+      "qfd_type_fa": "هیجان‌انگیز",
+      "epic_fa": "بازی‌وارسازی سالم و حفظ انگیزه",
+      "description_fa": "ایجاد امکان تشکیل گروه‌های مطالعه کوچک، تبادل یادداشت آموزشی و چالش‌های تیمی مبتنی بر یادگیری واقعی (نه صرفاً ارسال نوتیفیکیشن تبلیغاتی).",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز، می‌خواهم با دوستانم در چالش‌های یادگیری مشترک شرکت کنم و پیشرفت واقعی هم را تشویق کنیم.",
+      "story_points": 5,
+      "estimated_hours": 30,
+      "sla_metric_fa": "افزایش نرخ ماندگاری ۳۰ روزه (Retention) کاربران عضو گروه مطالعه >= 20%",
+      "mentions": 164,
+      "mention_share_pct": 6.9,
+      "pain_mentions": 86,
+      "pain_ratio_pct": 52.4,
+      "request_mentions": 20,
+      "total_upvotes": 2964,
+      "total_comments": 1835,
+      "monthly_counts": {
+        "2026-08": 27,
+        "2026-09": 39,
+        "2026-10": 41,
+        "2026-11": 43,
+        "2026-12": 14
+      },
+      "scores": {
+        "reddit_demand": 51.1,
+        "pain_severity": 54.4,
+        "educational_value": 68,
+        "feasibility": 80,
+        "weighted_score": 60.48
+      },
+      "urd_priority": {
+        "tier_en": "Optional",
+        "tier_fa": "نیاز اختیاری",
+        "moscow": "Could-have",
+        "definition_fa": "این امکان می‌تواند در سیستم وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1wz3v8o",
+          "title": "People who think Duolingo alone will help them become fluent in a language are fools, and those who don't use Duolingo because they think it won't help them learn a language are even bigger fools.",
+          "snippet": "I can speak 3 languages fluently and now I’m learning German through Duolingo.  After keeping a pretty long streak, I can say one thing for sure I am nowhere close to being fluent in German. But I can understand some Ger",
+          "date": "2026-10-06",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 448,
+          "num_comments": 125,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wz3v8o/people_who_think_duolingo_alone_will_help_them/"
+        },
+        {
+          "id": "1xxck1t",
+          "title": "Gamification gone wrong",
+          "snippet": "**TLDR; gamification is meant to reward users and give them a sense of satisfaction and achievement but the way Lily’s Fright Fest event is built is needlessly frustrating based on the excessive duplicates ratio and syst",
+          "date": "2026-11-16",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 338,
+          "num_comments": 125,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xxck1t/gamification_gone_wrong/"
+        },
+        {
+          "id": "1yczid9",
+          "title": "I wish duolingo would let us choose when to activate the 3x XP boost",
+          "snippet": "I typically do two sessions a day, one in the morning and one at night to get both the morning and night owl chests. However, because the 3x XP activates automatically without any control over it I have to do a long sess",
+          "date": "2026-12-04",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 289,
+          "num_comments": 28,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1yczid9/i_wish_duolingo_would_let_us_choose_when_to/"
+        },
+        {
+          "id": "1widw6w",
+          "title": "Ready to cancel super family - Junior's Ducking Toy Hunt",
+          "snippet": "Member since 2014 or so, Super for a few to several years now.  - I can't share family progress when opting out of leagues.  - I can't opt out of chests or having to press on the four ducking times after every ducking le",
+          "date": "2026-09-16",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 230,
+          "num_comments": 55,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1widw6w/ready_to_cancel_super_family_juniors_ducking_toy/"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "req_id": "REQ-06",
+      "title_fa": "کنترل کیفیت محتوای هوش مصنوعی و تمرین مکالمه تعاملی دقیق",
+      "title_en": "Quality-Assured AI Content & Interactive Conversation Practice",
+      "category": "Functional",
+      "category_fa": "عملکردی",
+      "qfd_type": "Exciting",
+      "qfd_type_fa": "هیجان‌انگیز",
+      "epic_fa": "یادگیری هوشمند و مکالمه تعاملی",
+      "description_fa": "تولید محتوای آموزشی یا مکالمه با هوش مصنوعی باید از فیلتر اعتبارسنجی زبان‌شناسی عبور کند تا جملات غیرطبیعی یا ترجمه‌های غلط به کاربر نشان داده نشود، و امکان مکالمه سناریومحور با تصحیح آنی در دسترس باشد.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز سطح متوسط، می‌خواهم در سناریوهای واقعی با یک هم‌صحبت هوشمند تمرین کنم که جملات طبیعی تولید کرده و اشتباهاتم را دقیق اصلاح کند.",
+      "story_points": 13,
+      "estimated_hours": 72,
+      "sla_metric_fa": "نرخ خطای محتوایی بازبینی‌شده < 1% و زمان پاسخ مکالمه <= 3 ثانیه",
+      "mentions": 121,
+      "mention_share_pct": 5.1,
+      "pain_mentions": 64,
+      "pain_ratio_pct": 52.9,
+      "request_mentions": 12,
+      "total_upvotes": 4811,
+      "total_comments": 1510,
+      "monthly_counts": {
+        "2026-08": 20,
+        "2026-09": 28,
+        "2026-10": 29,
+        "2026-11": 35,
+        "2026-12": 9
+      },
+      "scores": {
+        "reddit_demand": 42.5,
+        "pain_severity": 54.3,
+        "educational_value": 90,
+        "feasibility": 55,
+        "weighted_score": 59.2
+      },
+      "urd_priority": {
+        "tier_en": "Optional",
+        "tier_fa": "نیاز اختیاری",
+        "moscow": "Could-have",
+        "definition_fa": "این امکان می‌تواند در سیستم وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1xxck1t",
+          "title": "Gamification gone wrong",
+          "snippet": "**TLDR; gamification is meant to reward users and give them a sense of satisfaction and achievement but the way Lily’s Fright Fest event is built is needlessly frustrating based on the excessive duplicates ratio and syst",
+          "date": "2026-11-16",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 338,
+          "num_comments": 125,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xxck1t/gamification_gone_wrong/"
+        },
+        {
+          "id": "1y4ip51",
+          "title": "Obligatory “I’ve had enough now” post",
+          "snippet": "That’s enough now, I quit. My family subscription cancelled, 800+ day streak in the bin, I’m fed up of *paying* for enshittification.   What did it? A multitude of reasons:  * Engagement farming through UI tactics (tap 3",
+          "date": "2026-11-24",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 362,
+          "num_comments": 112,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1y4ip51/obligatory_ive_had_enough_now_post/"
+        },
+        {
+          "id": "1x7zc2h",
+          "title": "Video calls with Lily are such a broken way to gain XP if you intend to top your league leader boards",
+          "snippet": "",
+          "date": "2026-10-17",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 233,
+          "num_comments": 47,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1x7zc2h/video_calls_with_lily_are_such_a_broken_way_to/"
+        },
+        {
+          "id": "1wqhhb7",
+          "title": "Can’t continue without super",
+          "snippet": "I’ve got two “video calls” in a row can can’t continue to without paying for super.",
+          "date": "2026-09-26",
+          "flair": "Bug?    :LucyTranspEmoij:",
+          "score": 143,
+          "num_comments": 33,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wqhhb7/cant_continue_without_super/"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "req_id": "REQ-12",
+      "title_fa": "پشتیبانی از خط‌های غیرلاتین، راست‌به‌چپ (RTL) و تمرین نوشتاری الفبا",
+      "title_en": "Non-Latin Scripts, RTL Support & Interactive Writing/Alphabet Drills",
+      "category": "Domain",
+      "category_fa": "دامنه",
+      "qfd_type": "Expected",
+      "qfd_type_fa": "مورد انتظار",
+      "epic_fa": "عمق آموزشی و استانداردهای زبانی",
+      "description_fa": "پشتیبانی بومی از نگارش راست‌به‌چپ (مانند فارسی و عربی) و خط‌های غیرلاتین (کانجی، هانگول، سیریلیک) همراه با تمرین ترسیم حروف، تفکیک اعراب/تلفظ و نمایش بدون خطای کاراکتر.",
+      "user_story_fa": "به‌عنوان یک زبان‌آموز خط‌های غیرلاتین یا کاربر فارسی‌زبان، می‌خواهم آموزش الفبا، تمرین نوشتن کاراکترها و چیدمان راست‌به‌چپ بدون به‌هم‌ریختگی در برنامه وجود داشته باشد.",
+      "story_points": 8,
+      "estimated_hours": 45,
+      "sla_metric_fa": "پشتیبانی ۱۰۰٪ Unicode BiDi/RTL و صفر خطای رندر کاراکتر در خط‌های غیرلاتین",
+      "mentions": 81,
+      "mention_share_pct": 3.4,
+      "pain_mentions": 40,
+      "pain_ratio_pct": 49.4,
+      "request_mentions": 12,
+      "total_upvotes": 1787,
+      "total_comments": 910,
+      "monthly_counts": {
+        "2026-08": 15,
+        "2026-09": 19,
+        "2026-10": 16,
+        "2026-11": 20,
+        "2026-12": 11
+      },
+      "scores": {
+        "reddit_demand": 33.1,
+        "pain_severity": 52.5,
+        "educational_value": 89,
+        "feasibility": 76,
+        "weighted_score": 58.36
+      },
+      "urd_priority": {
+        "tier_en": "Optional",
+        "tier_fa": "نیاز اختیاری",
+        "moscow": "Could-have",
+        "definition_fa": "این امکان می‌تواند در سیستم وجود داشته باشد."
+      },
+      "sample_posts": [
+        {
+          "id": "1wgzv2m",
+          "title": "All 39 of these at the same time, every day, for 2+ years. Ranked by how much I actually learned.",
+          "snippet": "Duolingo put out a blog post a while back about which language is easiest to learn and never actually committed to an answer. It's Esperanto.  Quick note on what I'm ranking here: this is course quality, not language dif",
+          "date": "2026-09-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 438,
+          "num_comments": 150,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wgzv2m/all_39_of_these_at_the_same_time_every_day_for_2/"
+        },
+        {
+          "id": "1xg7bay",
+          "title": "Is it just me, or do most of the characters now have unlikeable or contrived personalities?",
+          "snippet": "I've been using Duolingo since I was like twelve, and stories were always one of my favourite activities on the app. I mainly read them in French, and I've been occasionally reading English stories too out of sheer curio",
+          "date": "2026-10-26",
+          "flair": "Constructive Criticism  :DuoEmoji1transp:",
+          "score": 164,
+          "num_comments": 50,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1xg7bay/is_it_just_me_or_do_most_of_the_characters_now/"
+        },
+        {
+          "id": "1w8hyug",
+          "title": "Multiple answers for a single prompt makes no sense! We shouldn't have to guess.",
+          "snippet": "I hate exercises like this where multiple correct answers fit, but only one is actually accepted by the app.  ​In this question (\"She looks co\\_\\_\\_\\_ and worried.\"), both \"confused\" and \"concerned\" make total sense gram",
+          "date": "2026-09-06",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 101,
+          "num_comments": 33,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1w8hyug/multiple_answers_for_a_single_prompt_makes_no/"
+        },
+        {
+          "id": "1wr8p5b",
+          "title": "Are you satisfied with Duolingo?",
+          "snippet": "I am Korean and writing using a translator It could be strange.  I know a lot of people are dissatisfied with Duolingo, but it's strange that the number of users keeps increasing while the company's revenue continues to",
+          "date": "2026-09-27",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 42,
+          "num_comments": 49,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wr8p5b/are_you_satisfied_with_duolingo/"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "req_id": "REQ-11",
+      "title_fa": "پشتیبانی واقعی از حالت آفلاین و دانلود بسته‌های درسی",
+      "title_en": "True Offline Learning Mode & Downloadable Lesson Packs",
+      "category": "Non-Functional",
+      "category_fa": "غیرعملکردی",
+      "qfd_type": "Exciting",
+      "qfd_type_fa": "هیجان‌انگیز",
+      "epic_fa": "کیفیت فنی، کارایی و قابلیت اطمینان",
+      "description_fa": "امکان دانلود یک واحد کامل یا مجموعه درس‌ها (شامل فایل صوتی) برای مطالعه در سفر، مترو یا محیط‌های بدون اینترنت و همگام‌سازی خودکار پیشرفت پس از اتصال مجدد.",
+      "user_story_fa": "به‌عنوان کاربری که در مسیر رفت‌وآمد بدون اینترنت مطالعه می‌کنم، می‌خواهم درس‌ها را از قبل دانلود کنم و به‌صورت آفلاین تمرین انجام دهم.",
+      "story_points": 8,
+      "estimated_hours": 48,
+      "sla_metric_fa": "اجرای ۱۰۰٪ درس‌های دانلودشده بدون اینترنت و همگام‌سازی خودکار زیر ۵ ثانیه پس از اتصال",
+      "mentions": 15,
+      "mention_share_pct": 0.6,
+      "pain_mentions": 11,
+      "pain_ratio_pct": 73.3,
+      "request_mentions": 2,
+      "total_upvotes": 508,
+      "total_comments": 316,
+      "monthly_counts": {
+        "2026-08": 3,
+        "2026-09": 7,
+        "2026-10": 1,
+        "2026-11": 2,
+        "2026-12": 2
+      },
+      "scores": {
+        "reddit_demand": 15.8,
+        "pain_severity": 71.3,
+        "educational_value": 85,
+        "feasibility": 68,
+        "weighted_score": 54.81
+      },
+      "urd_priority": {
+        "tier_en": "Future Enhancement",
+        "tier_fa": "بهینه‌سازی آینده",
+        "moscow": "Won't-have (v1)",
+        "definition_fa": "بهینه‌سازی احتمالی برای نسخه‌های آتی محصول."
+      },
+      "sample_posts": [
+        {
+          "id": "1wgzv2m",
+          "title": "All 39 of these at the same time, every day, for 2+ years. Ranked by how much I actually learned.",
+          "snippet": "Duolingo put out a blog post a while back about which language is easiest to learn and never actually committed to an answer. It's Esperanto.  Quick note on what I'm ranking here: this is course quality, not language dif",
+          "date": "2026-09-15",
+          "flair": "General Discussion   :ZariProfile:",
+          "score": 438,
+          "num_comments": 150,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wgzv2m/all_39_of_these_at_the_same_time_every_day_for_2/"
+        },
+        {
+          "id": "1whoopw",
+          "title": "Is duolingo offline now?",
+          "snippet": "I can't access anything is it just me or everyone?",
+          "date": "2026-09-16",
+          "flair": "Bug?    :LucyTranspEmoij:",
+          "score": 26,
+          "num_comments": 51,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1whoopw/is_duolingo_offline_now/"
+        },
+        {
+          "id": "1vq1jt6",
+          "title": "Help it’s urgent",
+          "snippet": "My internet is OKAY, every other apps are working fine, Duolingo is updated. I have restarted the phone as well still it shows you are offline. 2 hours are remaining until my streak ends. Help me how to fix this!",
+          "date": "2026-08-16",
+          "flair": "Bug?    :LucyTranspEmoij:",
+          "score": 1,
+          "num_comments": 25,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1vq1jt6/help_its_urgent/"
+        },
+        {
+          "id": "1wijlaj",
+          "title": "Why MUST streak end at time zone midnight?",
+          "snippet": "I do every session before I go to bed for the past 4 years I live on the west coast and travel out to the east coast often for work. I don't buy wifi on the airplane and there have been a few times where I completely for",
+          "date": "2026-09-17",
+          "flair": "Bug?    :LucyTranspEmoij:",
+          "score": 7,
+          "num_comments": 11,
+          "has_pain": true,
+          "permalink": "https://www.reddit.com/r/duolingo/comments/1wijlaj/why_must_streak_end_at_time_zone_midnight/"
+        }
+      ],
+      "rank": 14
+    }
+  ]
+}
