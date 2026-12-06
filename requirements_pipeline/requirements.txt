@@ -1,0 +1,5 @@
+# Core pipeline runs using Python 3.9+ standard library (zero mandatory external packages).
+# Optional packages below enable Official Reddit API (PRAW) mode if you configure API keys in .env:
+praw>=7.7.1
+python-dotenv>=1.0.1
+requests>=2.31.0
