@@ -178,10 +178,10 @@ REQUIREMENT_CATALOG: List[RequirementDefinition] = [
         feasibility=74,
         sla_metric_fa="دسترس‌پذیری >= 99.5%، نرخ کرش < 0.2% و زمان پاسخ‌دهی <= 2 ثانیه",
         patterns=[
-            r"\bbug[s]?\b", r"\bglitch", r"\bcrash", r"\bfreez", r"\bstuck\b",
-            r"\bloading\b", r"\bnot\s+working\b", r"\bdoesn't\s+work\b", r"\bbroken\b",
-            r"\bsizing\s+issue", r"\bscreen\b", r"\bsync\b", r"\bupdate\b.*\bbroke",
-            r"\berror\b", r"\bblank\s+screen", r"\blag\b", r"\bslow\b",
+            r"\bbug[s]?\b", r"\bglitch", r"\bcrash", r"(?<!streak\s)\bfreez(ing|es|ed)\b",
+            r"\bstuck\b", r"\bnot\s+loading\b", r"\bnot\s+working\b", r"\bdoesn't\s+work\b",
+            r"\bbroken\b", r"\bsizing\s+issue", r"\b(blank|white|black|frozen)\s+screen\b",
+            r"\bsync\b", r"\bupdate\b.*\bbroke", r"\berror\b", r"\blag(ging|gy)?\b",
         ],
     ),
     RequirementDefinition(
